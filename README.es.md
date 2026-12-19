@@ -53,3 +53,9 @@ El componente externo `efergy_cc1101` (`esphome/components/efergy_cc1101/`) est�
 ## Créditos y referencias
 Parte de la idea inicial, la estructura de entidades en Home Assistant y el punto de partida para capturar las tramas de Efergy a 433 MHz con ESPHome + CC1101 provienen de:
 - **[91JJ/Efergy-CT-Clamp-Capture-for-ESP-Home](https://github.com/91JJ/Efergy-CT-Clamp-Capture-for-ESP-Home)**
+
+---
+
+## Licencia y exención de responsabilidad
+- **Licencia:** [CC BY-NC-SA 4.0](LICENSE) — Uso libre únicamente para fines personales y no comerciales. **Queda prohibida cualquier comercialización.**
+- **Responsabilidad:** Este proyecto se ofrece **"tal cual"**, sin garantías de ningún tipo. Su montaje y uso (especialmente cerca del cuadro eléctrico) se realizan **bajo tu propia responsabilidad**, quedando el autor exento de cualquier reclamación por daños.
