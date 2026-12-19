@@ -1,0 +1,31 @@
+# Secrets & personal configs
+esphome/secrets.yaml
+**/secrets.yaml
+configuration.yaml
+automations.yaml
+automations_manual.yaml
+
+# Local web app (not part of this CC1101 ESPHome repo)
+efergy-engage-app/
+
+# Build & runtime files
+esphome/.esphome/
+**/.esphome/
+**/__pycache__/
+*.pyc
+*.db
+*.db-wal
+*.db-shm
+
+# Personal notes, screenshots & local exports
+Imagenes/
+*.jpg
+!docs/images/*.jpg
+*.jpeg
+*.png
+*.pdf
+*.txt
+*.csv
+*.xls
+.DS_Store
+Thumbs.db
