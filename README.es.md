@@ -17,6 +17,9 @@ El componente externo `efergy_cc1101` (`esphome/components/efergy_cc1101/`) est�
 
 ## Hardware y cableado (ESP32 ↔ CC1101)
 
+> [!WARNING]
+> **Seguridad eléctrica:** Corta siempre el interruptor general antes de abrir el cuadro eléctrico o colocar/mover la pinza amperimétrica. No manipules cables con tensión sin la cualificación adecuada. Realizas cualquier instalación bajo tu exclusiva responsabilidad.
+
 ![Diagrama de Conexiones Efergy CC1101 ESP32](docs/images/wiring-diagram.jpg)
 
 | Pin CC1101 | GPIO ESP32 |
@@ -59,3 +62,4 @@ Parte de la idea inicial, la estructura de entidades en Home Assistant y el punt
 ## Licencia y exención de responsabilidad
 - **Licencia:** [CC BY-NC-SA 4.0](LICENSE) — Uso libre únicamente para fines personales y no comerciales. **Queda prohibida cualquier comercialización.**
 - **Responsabilidad:** Este proyecto se ofrece **"tal cual"**, sin garantías de ningún tipo. Su montaje y uso (especialmente cerca del cuadro eléctrico) se realizan **bajo tu propia responsabilidad**, quedando el autor exento de cualquier reclamación por daños.
+- **Marcas registradas:** *Efergy* es una marca comercial de su respectivo propietario. Este es un proyecto independiente de la comunidad sin afiliación oficial.
